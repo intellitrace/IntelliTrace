@@ -1,16 +1,22 @@
-## Hi there 👋
+# IntelliTrace - Flutter Asset Management App
 
-<!--
-**intellitrace/IntelliTrace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Description
+A simple asset tracking application built with Flutter and Firebase.
 
-Here are some ideas to get you started:
+## Features
+- Add Asset
+- QR Scan
+- Asset List
+- Dashboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- Flutter
+- Firebase
+- Firestore
+
+## Future Plans
+- RFID Integration
+- Multi-user support
+  git add .
+git commit -m "Added QR scanning feature"
+git push     
